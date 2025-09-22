@@ -1,0 +1,1 @@
+Email Assistant is an AI-powered tool built with the Gemini API to streamline email communication. It helps users draft professional messages, generate context-aware replies, and analyze content for clarity and tone. The project integrates a React.js frontend with a Spring Boot backend, providing a reliable and efficient platform for managing email workflows.
